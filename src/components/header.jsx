@@ -1,0 +1,15 @@
+const Header = () => {
+  return (
+    <div className="text-center">
+      <h1 className="text-5xl font-bold bg-linear-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
+        Çeviri +
+      </h1>
+
+      <p className="text-zinc-400 text-lg">
+        Hızlı ve güvenilir çeviri deneyimi
+      </p>
+    </div>
+  );
+};
+
+export default Header;
